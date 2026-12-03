@@ -658,10 +658,6 @@ img {
   .about-cats {
     width: 150px;
   }
-
-  .desktop-break {
-    display: none;
-  }
 }
 
 @media (max-width: 540px) {
