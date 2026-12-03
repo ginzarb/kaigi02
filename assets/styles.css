@@ -434,6 +434,49 @@ img {
   transform: rotate(-4deg);
 }
 
+.policy {
+  width: min(760px, calc(100% - 80px));
+  margin: 0 auto;
+  padding: 56px 0 80px;
+}
+
+.policy-heading {
+  margin-bottom: 32px;
+  border-bottom: 3px solid var(--ruby);
+  padding-bottom: 20px;
+}
+
+.policy h1 {
+  margin: 7px 0 0;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 28px;
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+}
+
+.policy h2 {
+  margin: 44px 0 12px;
+  border-left: 3px solid var(--ruby);
+  padding-left: 12px;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 20px;
+  letter-spacing: 0.05em;
+  line-height: 1.5;
+}
+
+.policy p,
+.policy ul {
+  margin: 0 0 12px;
+}
+
+.policy ul {
+  padding-left: 1.5em;
+}
+
+.policy a {
+  overflow-wrap: anywhere;
+}
+
 .site-footer {
   border-top: 1px solid var(--rule);
   padding: 30px 0 20px;
@@ -527,7 +570,8 @@ img {
   .site-header,
   .site-footer,
   .information,
-  .about {
+  .about,
+  .policy {
     width: calc(100% - 48px);
   }
 
@@ -668,8 +712,21 @@ img {
   .site-header,
   .site-footer,
   .information,
-  .about {
+  .about,
+  .policy {
     width: calc(100% - 40px);
+  }
+
+  .policy {
+    padding-top: 40px;
+  }
+
+  .policy h1 {
+    font-size: 23px;
+  }
+
+  .policy h2 {
+    font-size: 18px;
   }
 
   .site-nav {
