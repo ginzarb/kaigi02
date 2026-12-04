@@ -77,6 +77,18 @@ img {
   top: 12px;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .site-header,
 .site-footer {
   width: min(1080px, calc(100% - 80px));
@@ -434,6 +446,91 @@ img {
   transform: rotate(-4deg);
 }
 
+.timetable {
+  width: min(1000px, calc(100% - 80px));
+  margin: 0 auto 80px;
+  border-top: 3px solid var(--ruby);
+  padding-top: 28px;
+}
+
+.timetable-heading {
+  padding: 0 0 24px;
+}
+
+.timetable-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 1px solid var(--rule);
+  table-layout: fixed;
+  text-align: left;
+}
+
+.timetable-table thead th {
+  padding: 12px 24px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.timetable-table thead th:first-child {
+  width: 110px;
+}
+
+.timetable-table th,
+.timetable-table td {
+  border-bottom: 1px solid var(--rule);
+}
+
+.timetable-table tbody th,
+.timetable-table td {
+  padding: 24px;
+  vertical-align: top;
+}
+
+.timetable-time {
+  color: var(--ruby);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.timetable-session {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.timetable-speaker {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.timetable-row--break {
+  background: var(--paper-light);
+}
+
+.timetable-table .timetable-row--break > * {
+  padding-block: 18px;
+}
+
+.timetable-row--break .timetable-time {
+  color: var(--muted);
+  font-size: 20px;
+}
+
+.timetable-row--break .timetable-session {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+
 .policy {
   width: min(760px, calc(100% - 80px));
   margin: 0 auto;
@@ -571,6 +668,7 @@ img {
   .site-footer,
   .information,
   .about,
+  .timetable,
   .policy {
     width: calc(100% - 48px);
   }
@@ -702,6 +800,43 @@ img {
   .about-cats {
     width: 150px;
   }
+
+  .timetable {
+    margin-bottom: 52px;
+    padding-top: 22px;
+  }
+
+  .timetable-heading {
+    margin-bottom: 0;
+  }
+
+  .timetable-table thead th {
+    padding: 10px 12px;
+  }
+
+  .timetable-table thead th:first-child {
+    width: 76px;
+  }
+
+  .timetable-table tbody th {
+    padding: 20px 12px;
+  }
+
+  .timetable-table td {
+    padding: 20px 12px 20px 4px;
+  }
+
+  .timetable-time {
+    font-size: 20px;
+  }
+
+  .timetable-session {
+    font-size: 14px;
+  }
+
+  .timetable-row--break .timetable-time {
+    font-size: 18px;
+  }
 }
 
 @media (max-width: 540px) {
@@ -709,6 +844,7 @@ img {
   .site-footer,
   .information,
   .about,
+  .timetable,
   .policy {
     width: calc(100% - 40px);
   }
@@ -727,6 +863,18 @@ img {
 
   .site-nav {
     gap: 15px;
+  }
+
+  .site-header--conference {
+    flex-wrap: wrap;
+    gap: 4px;
+    padding-block: 14px;
+  }
+
+  .site-header--conference .site-nav {
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
   }
 
   .hero {
